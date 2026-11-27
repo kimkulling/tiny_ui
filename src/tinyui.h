@@ -94,6 +94,11 @@ SOFTWARE.
 #   include <Commdlg.h>
 #endif
 
+#define tui_new(x) new x
+#define tui_new_array(x, size) new x[size]
+#define tui_delete(x) delete x
+#define tui_delete_array(x) delete[] x
+
 // Forward declarations -------------------------------------------------------
 
 namespace tinyui {
